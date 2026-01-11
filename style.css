@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+  color: #1f2933;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+.hero {
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #1f2933, #111827);
+  color: #fff;
+  text-align: center;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #10b981;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(16,185,129,0.4);
+}
+
+footer {
+  background: #e5e7eb;
+  padding: 25px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+footer a {
+  color: #10b981;
+  text-decoration: none;
+}
+
+/* Cursor effect */
+.cursor {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(16,185,129,0.6);
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease-out;
+}
